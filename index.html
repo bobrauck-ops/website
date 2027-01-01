@@ -4,38 +4,132 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bob Rauck</title>
-<meta name="description" content="The personal website of Bob Rauck. More to come.">
+<meta name="description" content="Bob Rauck leads learning operations at SAP and builds software that takes the busywork out of things.">
 <meta property="og:title" content="Bob Rauck">
-<meta property="og:description" content="More to come.">
+<meta property="og:description" content="Bob Rauck leads learning operations at SAP and builds software that takes the busywork out of things.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://bobrauck.com/">
 <link rel="canonical" href="https://bobrauck.com/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f4d46'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' fill='white' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E">
 <style>
-  :root { color-scheme: light dark; --bg: #f4f6f4; --ink: #17211f; --soft: #52605c; --accent: #1f4d46; }
+  :root { color-scheme: light dark; --bg: #f4f6f4; --ink: #17211f; --soft: #52605c; --accent: #1f4d46; --line: #d3dbd7; }
   @media (prefers-color-scheme: dark) {
-    :root { --bg: #121a18; --ink: #e9efec; --soft: #9dada8; --accent: #7fc0b2; }
+    :root { --bg: #121a18; --ink: #e9efec; --soft: #9dada8; --accent: #7fc0b2; --line: #2c3935; }
   }
   * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
   body {
-    margin: 0; min-height: 100vh; min-height: 100svh;
-    display: grid; align-items: center;
-    padding: 2rem clamp(1.5rem, 10vw, 9rem);
+    margin: 0; padding: 0 clamp(1.5rem, 10vw, 9rem);
     background: var(--bg); color: var(--ink);
     font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.125rem; line-height: 1.6;
   }
+  a { color: var(--accent); text-underline-offset: 0.2em; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+  header { padding: clamp(4rem, 16vh, 9rem) 0 clamp(3rem, 9vh, 5.5rem); }
   h1 {
     margin: 0; font-weight: 400; line-height: 1;
     font-size: clamp(3.25rem, 13vw, 8.5rem); letter-spacing: -0.03em;
     color: var(--accent);
   }
-  p { margin: 1.5rem 0 0; font-size: clamp(1.125rem, 2.2vw, 1.5rem); color: var(--soft); }
+  .intro { max-width: 34ch; margin: 1.5rem 0 0; font-size: clamp(1.25rem, 2.4vw, 1.625rem); line-height: 1.4; color: var(--soft); }
+  nav { display: flex; flex-wrap: wrap; gap: 0.5rem 1.75rem; margin-top: 2rem; }
+  section { border-top: 1px solid var(--line); padding: clamp(2.25rem, 6vw, 4rem) 0; }
+  h2 { margin: 0 0 1.5rem; font-weight: 400; font-size: 1.75rem; line-height: 1.2; color: var(--accent); }
+  h3 { margin: 0; font-size: 1.1875rem; line-height: 1.35; }
+  p { margin: 0 0 1.1rem; }
+  .body { max-width: 62ch; }
+  .body > :last-child { margin-bottom: 0; }
+  .item { margin-bottom: 2rem; }
+  .item p { margin: 0.35rem 0 0; }
+  .meta { color: var(--soft); font-size: 1rem; }
+  @media (min-width: 60rem) {
+    section { display: grid; grid-template-columns: 14rem 1fr; gap: 2rem; }
+  }
 </style>
 </head>
 <body>
-<main>
+<header>
   <h1>Bob Rauck</h1>
-  <p>More to come.</p>
+  <p class="intro">I lead learning operations at SAP, and I build software that takes the busywork out of things.</p>
+  <nav aria-label="Sections">
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+<main>
+  <section id="about">
+    <h2>About</h2>
+    <div class="body">
+      <p>I’ve spent 27 years at SAP, most of it finding slow, manual work and building something better. Today I lead the global team that publishes SAP’s learning content for consultants, partners, and customers.</p>
+      <p>Along the way I designed L2MS, the system SAP uses to publish its live training sessions worldwide. Lately my focus is AI. In 2026 I used it to rethink how we document 19 complex processes, and we finished in three weeks instead of the usual six to eight months.</p>
+      <p>Outside work, I build apps for problems I run into myself. I live in Ellicott City, Maryland.</p>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="body">
+      <div class="item">
+        <h3>Say It</h3>
+        <p>Dictation for Mac and Windows. Hold a key, speak, and your words appear wherever you’re typing. On the Mac, speech is transcribed on your own computer.</p>
+        <p><a href="https://github.com/bobrauck-ops/say-it-releases/releases">Download Say It</a></p>
+      </div>
+      <div class="item">
+        <h3>Kodi Explorer</h3>
+        <p>A way to wander through movies, TV, and music. Start with a film or a person and follow the connections between directors, casts, and genres.</p>
+        <p><a href="https://github.com/bobrauck-ops/kodi-explorer">View Kodi Explorer on GitHub</a></p>
+      </div>
+      <div class="item">
+        <h3>Wine Bar Staffing</h3>
+        <p>Scheduling, shift sign-ups, and time cards for a working wine bar, used by its real staff.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="body">
+      <div class="item">
+        <h3>Global Lead, Learning Managed Services</h3>
+        <div class="meta">SAP, 2017–present</div>
+        <p>Lead global learning publishing and its move to AI.</p>
+      </div>
+      <div class="item">
+        <h3>Vice President, Infrastructure &amp; Operations, Sales University</h3>
+        <div class="meta">SAP, 2015–2017</div>
+        <p>Started the managed services work that became L2MS.</p>
+      </div>
+      <div class="item">
+        <h3>Director, Infrastructure &amp; Operations, Sales University</h3>
+        <div class="meta">SAP, 2009–2015</div>
+        <p>Led ROI measurement behind about 25 industry awards, including Brandon Hall and ATD.</p>
+      </div>
+      <div class="item">
+        <h3>Reporting, Planning &amp; PMO Leadership</h3>
+        <div class="meta">SAP, 1999–2009</div>
+        <p>Rose from business operations consultant to director.</p>
+      </div>
+      <div class="item">
+        <h3>Business Analyst / Merchandise Planner</h3>
+        <div class="meta">Zany Brainy, 1995–1999</div>
+      </div>
+      <div class="item">
+        <h3>Education</h3>
+        <p>B.S. Marketing, University of Maryland, College Park<br>Phillips ROI Practitioner, Phillips ROI Academy</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="body">
+      <p><a href="https://www.linkedin.com/in/robert-rauck-1599953">Connect with me on LinkedIn</a></p>
+    </div>
+  </section>
 </main>
 </body>
 </html>
