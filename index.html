@@ -43,6 +43,7 @@
   .body > :last-child { margin-bottom: 0; }
   .item { margin-bottom: 2rem; }
   .item p { margin: 0.35rem 0 0; }
+  .links { display: flex; flex-wrap: wrap; gap: 0.35rem 1.5rem; margin: 0.35rem 0 0; padding: 0; list-style: none; }
   .meta { color: var(--soft); font-size: 1rem; }
   @media (min-width: 60rem) {
     section { display: grid; grid-template-columns: 14rem 1fr; gap: 2rem; }
@@ -75,8 +76,13 @@
     <div class="body">
       <div class="item">
         <h3>Say It</h3>
-        <p>Dictation for Mac and Windows. Hold a key, speak, and your words appear wherever you’re typing. On the Mac, speech is transcribed on your own computer.</p>
-        <p><a href="https://github.com/bobrauck-ops/say-it-releases/releases">Download Say It</a></p>
+        <p>Dictation for Mac and Windows. Hold a key, speak, and your words appear wherever you’re typing. Speech is transcribed on your own computer.</p>
+        <ul class="links">
+          <li><a href="https://bobrauck-ops.github.io/say-it-releases/guide/">Read the guide</a></li>
+          <li><a href="https://github.com/bobrauck-ops/say-it-releases/releases/latest">Download for Mac</a></li>
+          <li><a href="https://apps.microsoft.com/detail/9NMN99P2CC6S">Get it from the Microsoft Store</a></li>
+          <li><a href="https://github.com/bobrauck-ops/say-it-releases/releases/download/windows-latest/SayIt-win-Setup.exe">Windows installer</a></li>
+        </ul>
       </div>
       <div class="item">
         <h3>Kodi Explorer</h3>
